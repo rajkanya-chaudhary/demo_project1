@@ -1,0 +1,32 @@
+<!-- <p>users works!</p> -->
+ <h2>Users</h2>
+
+<div class="form">
+  <input type="text" placeholder="Name" [(ngModel)]="userModel.name">
+  <input type="email" placeholder="Email" [(ngModel)]="userModel.email">
+  <input type="text" placeholder="Role" [(ngModel)]="userModel.role">
+
+  <button *ngIf="!editMode" (click)="addUser()">Add User</button>
+  <button *ngIf="editMode" (click)="updateUser()">Update User</button>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th><th>Name</th><th>Email</th><th>Role</th><th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{user.id}}</td>
+      <td>{{user.name}}</td>
+      <td>{{user.email}}</td>
+      <td>{{user.role}}</td>
+      <td>
+        <button (click)="editUser(user)">Edit</button>
+        <button (click)="deleteUser(user.id!)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+

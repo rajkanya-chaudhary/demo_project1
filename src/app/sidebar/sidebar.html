@@ -1,0 +1,27 @@
+<!-- <p>sidebar works!</p> -->
+ <div class="sidebar" [class.closed]="!isOpen()">
+
+  <div class="logo">
+    <span *ngIf="isOpen()">My App</span>
+    <button (click)="toggle()">☰</button>
+  </div>
+
+  <ul>
+    <li routerLink="/dashboard" routerLinkActive="active">
+      <span>📊</span>
+      <span *ngIf="isOpen()">Dashboard</span>
+    </li>
+
+    <li routerLink="/users" routerLinkActive="active">
+      <span>👤</span>
+      <span *ngIf="isOpen()">Users</span>
+    </li>
+
+    <li routerLink="/settings" routerLinkActive="active">
+      <span>⚙</span>
+      <span *ngIf="isOpen()">Settings</span>
+    </li>
+  </ul>
+
+</div>
+

@@ -1,0 +1,11 @@
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.content {
+   flex: 1;                 /* 🔥 this was missing */
+   padding: 20px;
+  overflow: auto;
+  background: #f8fafc;
+}  

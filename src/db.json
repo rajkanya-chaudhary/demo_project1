@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "4f42",
+      "name": "Dimpal chaudhary",
+      "email": "dc503846@gmail.com",
+      "role": "User"
+    },
+    {
+      "id": "27d6",
+      "name": "Aman chuadhary",
+      "email": "amn267@gmail.com",
+      "role": "User"
+    }
+  ]
+}
